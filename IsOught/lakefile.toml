@@ -1,0 +1,11 @@
+name = "HumesLaw"
+version = "0.1.0"
+defaultTargets = ["HumesLaw"]
+
+[leanOptions]
+autoImplicit = false
+# Any warning (including "declaration uses 'sorry'") fails the build.
+warningAsError = true
+
+[[lean_lib]]
+name = "HumesLaw"

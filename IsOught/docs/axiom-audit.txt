@@ -1,0 +1,177 @@
+'HumesLaw.locality' does not depend on any axioms
+'HumesLaw.humes_law' does not depend on any axioms
+'HumesLaw.ought_atom_normative' does not depend on any axioms
+'HumesLaw.prior_valid' does not depend on any axioms
+'HumesLaw.prior_not_descriptive' does not depend on any axioms
+'HumesLaw.prior_not_normative' does not depend on any axioms
+'HumesLaw.prior_mixed' does not depend on any axioms
+'HumesLaw.normative_iff_not_entailed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.bot_descriptive_and_normative' does not depend on any axioms
+'HumesLaw.Bridge.ought_implies_can_valid' does not depend on any axioms
+'HumesLaw.Bridge.cannot_entails_not_ought' does not depend on any axioms
+'HumesLaw.Bridge.naive_humes_law_fails' depends on axioms: [propext]
+'HumesLaw.Bridge.narrow_locality_fails' does not depend on any axioms
+'HumesLaw.Bridge.humes_law' does not depend on any axioms
+'HumesLaw.Bridge.neg_ought_atom_mixed' depends on axioms: [propext]
+'HumesLaw.Bridge.ought_atom_normative' depends on axioms: [propext]
+'HumesLaw.Barrier.valid_iff_no_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.doesWorkAt_iff_not_settled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.factual_iff_settled_everywhere' does not depend on any axioms
+'HumesLaw.Barrier.induced_factual' does not depend on any axioms
+'HumesLaw.Barrier.induced_largest' does not depend on any axioms
+'HumesLaw.Barrier.induced_equivalence' does not depend on any axioms
+'HumesLaw.Barrier.settled_of_settled_induced' does not depend on any axioms
+'HumesLaw.Barrier.doesWorkAt_induced' does not depend on any axioms
+'HumesLaw.Barrier.master_of_class' does not depend on any axioms
+'HumesLaw.Barrier.master' does not depend on any axioms
+'HumesLaw.Barrier.master'' does not depend on any axioms
+'HumesLaw.Barrier.master_true' does not depend on any axioms
+'HumesLaw.Barrier.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.classification_of_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.settled_iff_decided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.doesWorkAt_iff_undecided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.jointlyFactual_of_factual' does not depend on any axioms
+'HumesLaw.Barrier.master_joint' does not depend on any axioms
+'HumesLaw.Barrier.classification_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.no_fourth_bin' does not depend on any axioms
+'HumesLaw.Barrier.repair_needs_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.factual_iff_preserved' does not depend on any axioms
+'HumesLaw.Barrier.master_of_preserved' does not depend on any axioms
+'HumesLaw.Barrier.general_barrier' does not depend on any axioms
+'HumesLaw.Barrier.Fragile.doesWorkAt' does not depend on any axioms
+'HumesLaw.Barrier.factual_premises_needed' depends on axioms: [propext]
+'HumesLaw.Barrier.validity_needed' depends on axioms: [propext]
+'HumesLaw.Barrier.locality_needed' depends on axioms: [propext]
+'HumesLaw.Barrier.global_version_false' depends on axioms: [propext]
+'HumesLaw.Barrier.decided_needs_equivalence' depends on axioms: [propext]
+'HumesLaw.Barrier.bins_overlap' depends on axioms: [propext]
+'HumesLaw.Barrier.jointlyFactual_strictly_weaker' depends on axioms: [propext]
+'HumesLaw.Barrier.validOn_iff_valid_insert' does not depend on any axioms
+'HumesLaw.Barrier.restrict_valid_iff' depends on axioms: [propext]
+'HumesLaw.Barrier.narrowing_not_factual' does not depend on any axioms
+'HumesLaw.Barrier.nonvacuous' depends on axioms: [propext]
+'HumesLaw.Barrier.moral_does_work_everywhere' depends on axioms: [propext]
+'HumesLaw.Barrier.idle_of_definition' does not depend on any axioms
+'HumesLaw.Barrier.idle_of_no_moral_variation' does not depend on any axioms
+'HumesLaw.Barrier.idle_of_supervenient_restriction' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.missing_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.idle_of_factual' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.working_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.readings_exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.valid_exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.Prior.valid' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.Prior.idle' depends on axioms: [propext]
+'HumesLaw.Barrier.Gallery.Prior.works_only_where_premise_false' depends on axioms: [propext]
+'HumesLaw.Barrier.Gallery.Prior.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.Prior.witness' depends on axioms: [propext]
+'HumesLaw.Barrier.Gallery.ContradictoryPremises.idle' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.ContradictoryPremises.witness' depends on axioms: [propext]
+'HumesLaw.Barrier.Gallery.OughtImpliesCan.with_oic_valid' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.OughtImpliesCan.as_premise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.OughtImpliesCan.oic_not_factual' depends on axioms: [propext]
+'HumesLaw.Barrier.Gallery.OughtImpliesCan.as_logic' depends on axioms: [propext]
+'HumesLaw.Barrier.Gallery.OughtImpliesCan.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.OughtImpliesCan.Witness.hypotheses' depends on axioms: [propext]
+'HumesLaw.Barrier.Gallery.BlackChess.readingA' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.BlackChess.readingB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.BlackChess.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.BlackChess.Witness.readingA_hypotheses' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.BlackChess.Witness.readingB_hypotheses' depends on axioms: [propext]
+'HumesLaw.Barrier.Gallery.Searle.readingA' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.Searle.readingB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.Searle.readingC' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.Searle.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.Searle.Witness.readingA_hypotheses' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.Searle.Witness.readingB_hypotheses' depends on axioms: [propext]
+'HumesLaw.Barrier.Gallery.Searle.Witness.readingC_hypotheses' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.FunctionalGood.readingA' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.FunctionalGood.readingB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.FunctionalGood.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.FunctionalGood.Witness.readingA_hypotheses' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.FunctionalGood.Witness.readingB_hypotheses' depends on axioms: [propext]
+'HumesLaw.Barrier.Gallery.AnalyticDefinition.idle' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.AnalyticDefinition.never_works' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.AnalyticDefinition.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.Supervenience.as_premise' depends on axioms: [propext]
+'HumesLaw.Barrier.Gallery.Supervenience.built_in' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.Supervenience.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.Supervenience.Witness.as_premise_hypotheses' depends on axioms: [propext]
+'HumesLaw.Barrier.Gallery.Supervenience.Witness.built_in_hypotheses' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.Neuroscience.readingA' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.Neuroscience.readingB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.Neuroscience.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.Neuroscience.witness' depends on axioms: [propext]
+'HumesLaw.Barrier.Gallery.DivineCommand.readingA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.DivineCommand.readingB' does not depend on any axioms
+'HumesLaw.Barrier.Gallery.DivineCommand.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Gallery.DivineCommand.witness' depends on axioms: [propext]
+'HumesLaw.Barrier.SDLInstance.entails_iff_valid' does not depend on any axioms
+'HumesLaw.Barrier.SDLInstance.descriptive_factual' does not depend on any axioms
+'HumesLaw.Barrier.SDLInstance.narrow_sameFacts_iff_induced' depends on axioms: [propext, Quot.sound]
+'HumesLaw.Barrier.SDLInstance.normative_iff_fragile' does not depend on any axioms
+'HumesLaw.Barrier.SDLInstance.humes_law_via_barrier' depends on axioms: [propext]
+'HumesLaw.Barrier.SDLInstance.local_humes_law' does not depend on any axioms
+'HumesLaw.Barrier.SDLInstance.ought_atom_does_work_everywhere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.SDLInstance.prior_idle' depends on axioms: [propext]
+'HumesLaw.Barrier.SDLInstance.prior_does_work_somewhere' does not depend on any axioms
+'HumesLaw.Barrier.SDLInstance.settled_invariant_under_reinterpretation' does not depend on any axioms
+'HumesLaw.Barrier.SDLInstance.entailed_invariant_under_reinterpretation' does not depend on any axioms
+'HumesLaw.Barrier.SDLInstance.scope_replacement_counterexample' does not depend on any axioms
+'HumesLaw.Barrier.SDLInstance.wide_sameFacts_iff_induced' does not depend on any axioms
+'HumesLaw.Barrier.SDLInstance.bridge_humes_law_via_barrier' depends on axioms: [propext]
+'HumesLaw.Barrier.SDLInstance.oic_idle_wide' depends on axioms: [propext]
+'HumesLaw.Barrier.SDLInstance.cannot_not_factual_narrow' does not depend on any axioms
+'HumesLaw.entails_subst' does not depend on any axioms
+'HumesLaw.Barrier.Formality.entailsOn_iff_validOn' does not depend on any axioms
+'HumesLaw.Barrier.Formality.substClosed_of_frameClass' does not depend on any axioms
+'HumesLaw.Barrier.Formality.substClosed_all' does not depend on any axioms
+'HumesLaw.Barrier.Formality.formal_sound_for_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Formality.formal_ought_entailed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Formality.no_formal_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Formality.formal_ought_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Formality.collapse_ought_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Formality.collapse_all_factual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Formality.collapse_nothing_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Formality.formality_dilemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Formality.formal_negative_ought_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Formality.formality_dilemma_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Formality.bridgeNarrowing_not_formal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Barrier.Formality.identityFrames_substClosed' does not depend on any axioms
+'HumesLaw.Barrier.Formality.identityFrames_bridge' does not depend on any axioms
+'HumesLaw.Barrier.Formality.identityFrames_collapse' does not depend on any axioms
+'HumesLaw.Barrier.Formality.reflexiveFrames_substClosed' does not depend on any axioms
+'HumesLaw.Barrier.Formality.reflexiveFrames_bridge' does not depend on any axioms
+'HumesLaw.Barrier.Formality.reflexiveFrames_collapse' does not depend on any axioms
+'HumesLaw.Intensional.sat_boolean' does not depend on any axioms
+'HumesLaw.Intensional.sat_box_congr' depends on axioms: [propext, Quot.sound]
+'HumesLaw.Intensional.sat_ofSDL' does not depend on any axioms
+'HumesLaw.Intensional.sat_subst' depends on axioms: [propext, Quot.sound]
+'HumesLaw.Intensional.entailsOn_iff_validOn' does not depend on any axioms
+'HumesLaw.Intensional.substClosed_of_frameClass' depends on axioms: [propext, Quot.sound]
+'HumesLaw.Intensional.formal_ought_entailed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Intensional.no_formal_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Intensional.formality_trilemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Intensional.collapse_ought_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Intensional.formality_trilemma_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Intensional.bridgeNarrowing_not_formal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.Intensional.everythingOught_formal' depends on axioms: [propext, Quot.sound]
+'HumesLaw.Intensional.everythingOught_horn' does not depend on any axioms
+'HumesLaw.Intensional.oughtIsIs_formal' depends on axioms: [propext, Quot.sound]
+'HumesLaw.Intensional.oughtIsIs_horn' does not depend on any axioms
+'HumesLaw.Intensional.nothingOught_formal' depends on axioms: [propext, Quot.sound]
+'HumesLaw.Intensional.nothingOught_horn' does not depend on any axioms
+'HumesLaw.ProofSystem.derives_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.ProofSystem.no_derivation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.ProofSystem.derivation_idle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.ProofSystem.prior_derivable' does not depend on any axioms
+'HumesLaw.ProofSystem.ought_not_derivable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.ProofSystem.deduction' does not depend on any axioms
+'HumesLaw.ProofSystem.lindenbaum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.ProofSystem.tower_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.ProofSystem.boxed_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.ProofSystem.truth_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.ProofSystem.satisfiable_of_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.ProofSystem.completeness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.ProofSystem.derives_iff_entails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.ProofSystem.consistent_iff_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HumesLaw.ProofSystem.no_derivation_of_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
